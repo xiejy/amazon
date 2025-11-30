@@ -1,0 +1,25 @@
+{
+  "url": "https://www.amazon.com/s?k=laptop",
+  "headless": false,
+  "max_pages": 2,
+  "delay": 3,
+  "scroll": true,
+  "scroll_count": 5,
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+  "selectors": {
+    "item_container": "div[data-component-type='s-search-result']",
+    "title": "h2 a span",
+    "price": "span.a-price-whole",
+    "rating": "span.a-icon-alt",
+    "reviews": "span.a-size-base.s-underline-text",
+    "image": {
+      "selector": "img.s-image",
+      "attribute": "src"
+    },
+    "link": {
+      "selector": "h2 a",
+      "attribute": "href"
+    }
+  }
+}
+
